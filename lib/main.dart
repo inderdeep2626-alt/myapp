@@ -3,12 +3,15 @@ import 'package:flutter/material.dart';
 void main(){
   runApp(MyApp());
 }
+
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return MaterialApp(
+      home: HomeScreen(),
+    );
   }
 }
 
@@ -22,17 +25,10 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
+    return  Scaffold(
       appBar: AppBar(
-        tittle: Text('flutter.App');
-        backgroundColor: Color.red
-      )
-
-    )
-      
-    
-
-    
-    
+        title: Text('Flutter App'),
+        backgroundColor: Colors.red
+        ),
+    );
   }
-}
